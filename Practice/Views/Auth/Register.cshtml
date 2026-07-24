@@ -1,0 +1,47 @@
+﻿@using Practice.Models.Data.Dto
+@model UserDto
+
+<div>@ViewBag.ErrorMessage</div>
+
+<form class="w-100" style="max-width: 400px;"asp-action="CreateUser">
+    <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input type="text"
+               class="form-control"
+               id="username"
+               name="username"
+               asp-for="Username"
+               placeholder="Enter your username"
+               required>
+    </div>
+
+    <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email"
+               class="form-control"
+               id="email"
+               name="email"
+               asp-for="Email"
+               placeholder="Enter your email"
+               required>
+    </div>
+
+    <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password"
+               class="form-control"
+               id="password"
+               name="password"
+               asp-for="Password"
+               placeholder="Create a password"
+               required>
+    </div>
+
+    <input type="submit" class="btn btn-success w-100" value="Submit">
+</form>
+
+@* This is one approach *@
+@* Existing User?<a href="/Auth/Login">Login Here</a> *@
+
+@* Other Approach *@
+<a asp-action="Login">Login here -- </a>

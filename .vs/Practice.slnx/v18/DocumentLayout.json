@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\divya\\Downloads\\Practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\dashboard\\productform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\dashboard\\productform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\models\\data\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\models\\data\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\models\\data\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\models\\data\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\dashboard\\updateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\dashboard\\updateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\migrations\\20260705142117_dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\migrations\\20260705142117_dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|c:\\users\\divya\\downloads\\practice\\practice\\migrations\\20260716101041_dbproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|Practice\\Practice.csproj|solutionrelative:practice\\migrations\\20260716101041_dbproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-24T18:56:18.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Program.cs",
+              "RelativeDocumentMoniker": "Practice\\Program.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Program.cs",
+              "RelativeToolTip": "Practice\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwCYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T14:07:36.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Practice\\Models\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Practice\\Models\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T19:51:03.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Practice\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Product.cs",
+              "RelativeToolTip": "Practice\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T10:04:07.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\appsettings.json",
+              "RelativeDocumentMoniker": "Practice\\appsettings.json",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\appsettings.json",
+              "RelativeToolTip": "Practice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-04T18:55:32.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Practice\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Practice\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAuwHAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T14:28:27.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Practice\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Practice\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T09:45:42.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\ProductForm.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Dashboard\\ProductForm.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\ProductForm.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Dashboard\\ProductForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-17T07:24:27.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "Practice\\Models\\Data\\Dto\\UserDto.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\Dto\\UserDto.cs",
+              "RelativeToolTip": "Practice\\Models\\Data\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:00:31.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\Dto\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Practice\\Models\\Data\\Dto\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\Data\\Dto\\ProductDto.cs",
+              "RelativeToolTip": "Practice\\Models\\Data\\Dto\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T06:45:53.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Practice\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Models\\User.cs",
+              "RelativeToolTip": "Practice\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T19:39:05.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-08T09:47:43.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateProductForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\UpdateProductForm.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Dashboard\\UpdateProductForm.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Dashboard\\UpdateProductForm.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Dashboard\\UpdateProductForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-18T11:10:29.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-05T14:34:52.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260716101041_dbproducttable.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Migrations\\20260716101041_dbproducttable.cs",
+              "RelativeDocumentMoniker": "Practice\\Migrations\\20260716101041_dbproducttable.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Migrations\\20260716101041_dbproducttable.cs",
+              "RelativeToolTip": "Practice\\Migrations\\20260716101041_dbproducttable.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T10:10:41.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Practice\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Practice\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-05T15:01:36.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260705142117_dbinit.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Migrations\\20260705142117_dbinit.cs",
+              "RelativeDocumentMoniker": "Practice\\Migrations\\20260705142117_dbinit.cs",
+              "ToolTip": "C:\\Users\\divya\\Downloads\\Practice\\Practice\\Migrations\\20260705142117_dbinit.cs",
+              "RelativeToolTip": "Practice\\Migrations\\20260705142117_dbinit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T14:21:17.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
